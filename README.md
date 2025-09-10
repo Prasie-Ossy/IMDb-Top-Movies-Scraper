@@ -1,0 +1,1 @@
+This project collects data on top 250 movies from IMDb. You track titles, ratings, votes, years, durations, certifications, and descriptions. You use requests and BeautifulSoup to fetch and parse data. You gather 25 entries. You organize data into a pandas DataFrame. Export it as a CSV file. Analyze rankings with this data.
